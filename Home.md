@@ -1,6 +1,6 @@
 Welcome to the Vampire-Survivors-Clone wiki!
 
-0. # Sugerowane "themes" gry:
+0. ## Sugerowane "themes" gry:
   - Średniowiecze/Fantasy
     | co                     | przyklad                                            |
     | :--------------------: | :-------------------------------------------------- |
@@ -26,13 +26,13 @@ Welcome to the Vampire-Survivors-Clone wiki!
     | mapa                   | dom, szkoła, inne miejsca w których przebywają dzieci, które mogą przyśnić się w koszmarach, …   |
     | przedmioty/bronie itp. | słodycze, zabawki, inne kojarzące się pozytywnie rzeczy |
 
-1. # O grze
+1. ## O grze
 
-2. # [Mapa](https://github.com/UZ-GameDev/Vampire-Survivors-Clone/wiki/Mapa)
+2. ## [Mapa](https://github.com/UZ-GameDev/Vampire-Survivors-Clone/wiki/Mapa)
 
-3. # Postacie
+3. ## Postacie
   - statystyki postaci
 
-4. # Wrogowie
+4. ## Wrogowie
 
-5. # Przedmioty
+5. ## Przedmioty
