@@ -28,7 +28,7 @@ Welcome to the Vampire-Survivors-Clone wiki!
 
 1. O grze
 
-2. Mapa
+2. [Mapa](https://github.com/UZ-GameDev/Vampire-Survivors-Clone/wiki/Mapa)
 
 3. Postacie
   - statystyki postaci
