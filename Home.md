@@ -32,6 +32,6 @@ Welcome to the Vampire-Survivors-Clone wiki!
 
 3. ## [Postacie](https://github.com/UZ-GameDev/Vampire-Survivors-Clone/wiki/Postacie)
 
-4. ## Wrogowie
+4. ## [Wrogowie](https://github.com/UZ-GameDev/Vampire-Survivors-Clone/wiki/Wrogowie)
 
-5. ## Przedmioty
+5. ## [Przedmioty](https://github.com/UZ-GameDev/Vampire-Survivors-Clone/wiki/Przedmioty)
