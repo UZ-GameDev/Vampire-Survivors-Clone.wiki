@@ -11,7 +11,7 @@
 |   szybkość   | Odpowiada za szybkość, zwinność poruszania się postaci (aka. movement).                                               |
 | modyfikatory | Odpowiadają za (tymczasową) zmianę statystyk postaci, np. -5% do szybkości na 1 min, +5 do obrażeń 100 razy.          |
 
-* - Przykładowa nazwa.
+\* - Przykładowa nazwa.
 
 ## [nazwa postaci #1]
 
