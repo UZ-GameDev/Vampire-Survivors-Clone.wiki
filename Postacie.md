@@ -15,4 +15,9 @@
 
 ## [nazwa postaci #1]
 
+Przykładowa postać, która ma lepsze jedne statystyki, a inne gorsze.
+
 ## [nazwa postaci #2]
+
+
+Przykładowa postać, której statystyki różnią się od postaci #1.
