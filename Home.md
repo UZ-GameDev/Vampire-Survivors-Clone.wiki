@@ -30,8 +30,7 @@ Welcome to the Vampire-Survivors-Clone wiki!
 
 2. ## [Mapa](https://github.com/UZ-GameDev/Vampire-Survivors-Clone/wiki/Mapa)
 
-3. ## Postacie
-  - statystyki postaci
+3. ## [Postacie](https://github.com/UZ-GameDev/Vampire-Survivors-Clone/wiki/Postacie)
 
 4. ## Wrogowie
 
