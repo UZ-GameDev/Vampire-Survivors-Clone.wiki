@@ -37,3 +37,8 @@ Wytrzymały i szybki, brakuje mu dobrych obrażeń.
 ### Eksplodujący
 
 Próbuje zbliżyć się do gracza by wybuchnąć, lub wybucha przy śmierci.
+
+## Boss
+
+Najtrudniejszy przeciwnik, którego gracz musi pokonać na koniec gry.
+
