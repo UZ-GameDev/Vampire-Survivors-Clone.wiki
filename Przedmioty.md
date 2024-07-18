@@ -18,11 +18,11 @@ Rzeczy, które wpływają na szybkość, odporność* oraz ilość HP. Przykład
 
 ### Hełm 
 
-+ 10 max HP, +0.15 odporności*
++10 max HP, +0.15 odporności*
 
 ### ciężka rękawica
 
-+ 0.1 odporności, - 1 szybkości
++0.1 odporności, -1 szybkości
 
 ## Utility
 
