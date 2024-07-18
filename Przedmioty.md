@@ -26,7 +26,15 @@ Rzeczy, które wpływają na szybkość, odporność* oraz ilość HP. Przykład
 
 ## Utility
 
-Rzeczy regenerujące HP, manę*.
+Rzeczy regenerujące (jednorazowo) HP, manę*.
+
+### Plaster
+
++20 HP.
+
+### Apteczka
+
++50% maksymalnego HP.
 
 ## Inne
 
